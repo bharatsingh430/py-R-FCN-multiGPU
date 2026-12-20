@@ -63,7 +63,7 @@ If you want to use/train this model, please use the coco branch of this reposito
 
 ### License
 
-R-FCN is released under the MIT License (refer to the LICENSE file for details).
+This project is licensed under [MITNC-1.0](LICENSE). Third-party materials retain their [original terms](THIRD_PARTY_LICENSES.txt).
 
 ### Citing R-FCN
 
